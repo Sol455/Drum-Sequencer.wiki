@@ -1,0 +1,1 @@
+In order to build it, you will have to install openFrameworks, https://openframeworks.cc/, and place the unzipped folder in the myApps Folder.
